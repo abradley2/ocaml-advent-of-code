@@ -7,7 +7,7 @@
 (package
  (name advent_of_code)
  (depends 
-   (ocaml (>= 5.4.1))
+   (ocaml (>= 5.5.2))
    (base (>= 0.17.3))
    (stdio (>= 0.17.0))
    (ppx_inline_test (>= 0.17.1))))

@@ -20,7 +20,7 @@ format:
 	ocamlformat --inplace ./**/*.ml
 
 _opam/:
-	opam switch create ./ 5.4.1
+	opam switch create ./ 5.5.2
 
 _build/: _opam/
 	dune build
