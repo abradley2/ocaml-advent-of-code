@@ -1,8 +1,14 @@
 # Advent of Code
 
-This project is pinned to OCaml version 5.4, so when utilizing ocaml-lsp-server I recommend version 1.26.1
+This project uses OCaml 5.5.2.
 
-Initialize the project with `make init`. This will create an Opam Switch, install `dune` and then add it to your current shell environment.
+Initialize the project with `make init`. This creates a local opam switch and installs the project, its dependencies, `dune`, `ocaml-lsp-server`, and `ocamlformat`.
+
+Then activate the switch in your current shell:
+
+```sh
+eval "$(opam env --switch=. --set-switch)"
+```
 
 Solutions for days 1 through 12 live in `solution/day_01.ml` through `solution/day_12.ml`.
 Each module has placeholders for both parts and inline tests.

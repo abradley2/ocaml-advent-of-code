@@ -6,8 +6,8 @@ build:
 
 .PHONY: init
 init: _opam/
-	eval $(opam env)
-	opam install dune ocaml-lsp-server ocamlformat 
+	opam install --switch=. . dune ocaml-lsp-server ocamlformat
+	eval "$(opam env --switch=. --set-switch)"
 
 .PHONY: clean
 clean:
